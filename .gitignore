@@ -1,0 +1,9 @@
+# Secrets
+.env
+*.key
+
+# Runtime state & logs
+state/
+__pycache__/
+*.pyc
+.pytest_cache/
